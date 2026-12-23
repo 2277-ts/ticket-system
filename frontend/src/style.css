@@ -1,0 +1,37 @@
+/* ============ 全局样式 ============
+这里放的样式会作用于所有页面。
+Ant Design Vue 自带一套样式，这里只做全局微调。 */
+
+/* 让 html 和 body 撑满全屏，去掉默认外边距 */
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+  color: #2b2350; /* 深紫黑正文 */
+  -webkit-font-smoothing: antialiased;
+  /* 整体背景：浅紫 → 浅蓝的柔和渐变，比纯白更活泼 */
+  background: linear-gradient(135deg, #faf7ff 0%, #eff6ff 100%);
+  background-attachment: fixed;
+}
+
+/* 滚动条：细一点、紫色调，更精致 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d3c8f0;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b9a8e8;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
